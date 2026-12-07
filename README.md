@@ -1,12 +1,12 @@
-\# Explainable and Bias-Aware Credit Risk Prediction
+# Explainable and Bias-Aware Credit Risk Prediction
 
 
 
-\[!\[Open in Streamlit](https://static.streamlit.io/badges/streamlit\_badge\_black\_white.svg)](https://jbc-credit-risk-framework.streamlit.app/)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://jbc-credit-risk-framework.streamlit.app/)
 
 
 
-\## Project Overview
+## Project Overview
 
 
 
@@ -14,25 +14,23 @@ This research develops and evaluates an explainable and bias-aware machine learn
 
 
 
-\## Live Application
+## Live Application
 
 
 
-Access the interactive research prototype by clicking the Streamlit badge above.
+Click the Streamlit badge above to access the interactive research prototype.
 
 
 
-\## Author
+## Author
 
 
 
-John Bernard Conteh
+**John Bernard Conteh**
 
 
 
-MSc Artificial Intelligence
+- MSc Artificial Intelligence
 
-
-
-University of Wolverhampton
+- University of Wolverhampton
 
