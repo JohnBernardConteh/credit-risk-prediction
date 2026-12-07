@@ -1,0 +1,157 @@
+{
+  "numeric_ranges": {
+    "PAY_AMT1": {
+      "minimum": 0.0,
+      "maximum": 873552.0
+    },
+    "PAY_AMT2": {
+      "minimum": 0.0,
+      "maximum": 1215471.0
+    },
+    "PAY_AMT3": {
+      "minimum": 0.0,
+      "maximum": 896040.0
+    },
+    "PAY_AMT4": {
+      "minimum": 0.0,
+      "maximum": 621000.0
+    },
+    "PAY_AMT5": {
+      "minimum": 0.0,
+      "maximum": 426529.0
+    },
+    "PAY_AMT6": {
+      "minimum": 0.0,
+      "maximum": 528666.0
+    },
+    "BILL_AMT1": {
+      "minimum": -165580.0,
+      "maximum": 964511.0
+    },
+    "BILL_AMT2": {
+      "minimum": -69777.0,
+      "maximum": 983931.0
+    },
+    "BILL_AMT3": {
+      "minimum": -61506.0,
+      "maximum": 855086.0
+    },
+    "BILL_AMT4": {
+      "minimum": -81334.0,
+      "maximum": 891586.0
+    },
+    "BILL_AMT5": {
+      "minimum": -81334.0,
+      "maximum": 927171.0
+    },
+    "BILL_AMT6": {
+      "minimum": -339603.0,
+      "maximum": 961664.0
+    },
+    "LIMIT_BAL": {
+      "minimum": 10000.0,
+      "maximum": 1000000.0
+    },
+    "AGE": {
+      "minimum": 21.0,
+      "maximum": 75.0
+    }
+  },
+  "categorical_values": {
+    "SEX": [
+      1,
+      2
+    ],
+    "EDUCATION": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "MARRIAGE": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "PAY_0": [
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "PAY_2": [
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "PAY_3": [
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "PAY_4": [
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "PAY_5": [
+      -2,
+      -1,
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "PAY_6": [
+      -2,
+      -1,
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "scenario_feature": "PAY_AMT1",
+  "scenario_upper_bound": 67572
+}

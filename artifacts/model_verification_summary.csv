@@ -1,0 +1,3 @@
+Model,Data source,Customers tested,Maximum probability difference,Mean probability difference,Probability tolerance,Probability failures,Classification agreement (%),Classification mismatches,Probability test,Classification test
+Unweighted,Held-out test,6000,0.0,0.0,1e-06,0,100.0,0,PASS,PASS
+Sex_reweighed,Held-out test,6000,0.0,0.0,1e-06,0,100.0,0,PASS,PASS

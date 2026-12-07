@@ -1,0 +1,9 @@
+Customer ID,Data source,Model,Actual outcome,Actual outcome label,Notebook probability,Exported probability,Absolute difference,Decision threshold,Notebook classification,Exported classification,Notebook prediction,Exported prediction,Outcome verification,Probability test,Classification test
+452,Development case study,Unweighted,1,Default,0.6919299960136414,0.6919299960136414,0.0,0.25,1,1,Default,Default,PASS,PASS,PASS
+18949,Development case study,Unweighted,0,Non-default,0.20602665841579437,0.20602665841579437,0.0,0.25,0,0,Non-default,Non-default,PASS,PASS,PASS
+21866,Development case study,Unweighted,0,Non-default,0.35767775774002075,0.35767775774002075,0.0,0.25,1,1,Default,Default,PASS,PASS,PASS
+24466,Development case study,Unweighted,1,Default,0.1268584430217743,0.1268584430217743,0.0,0.25,0,0,Non-default,Non-default,PASS,PASS,PASS
+452,Development case study,Sex_reweighed,1,Default,0.6933245062828064,0.6933245062828064,0.0,0.25,1,1,Default,Default,PASS,PASS,PASS
+18949,Development case study,Sex_reweighed,0,Non-default,0.2167365998029709,0.2167365998029709,0.0,0.25,0,0,Non-default,Non-default,PASS,PASS,PASS
+21866,Development case study,Sex_reweighed,0,Non-default,0.36388862133026123,0.36388862133026123,0.0,0.25,1,1,Default,Default,PASS,PASS,PASS
+24466,Development case study,Sex_reweighed,1,Default,0.10332431644201279,0.10332431644201279,0.0,0.25,0,0,Non-default,Non-default,PASS,PASS,PASS

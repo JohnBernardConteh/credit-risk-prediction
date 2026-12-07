@@ -1,0 +1,17 @@
+Artifact,Exists,File size (bytes),Verification
+model_bundle.pkl,True,1008482,PASS
+demo_customers.csv,True,580208,PASS
+customer_sources.csv,True,123919,PASS
+test_performance.csv,True,470,PASS
+test_fairness_gaps.csv,True,569,PASS
+test_group_metrics.csv,True,2064,PASS
+test_confidence_intervals.csv,True,1456,PASS
+test_paired_differences.csv,True,720,PASS
+model_verification_summary.csv,True,363,PASS
+case_study_verification.csv,True,1422,PASS
+lime_reference.csv,True,2134429,PASS
+calibration_Unweighted.csv,True,1415,PASS
+calibration_Sex_reweighed.csv,True,1434,PASS
+calibration_verification_summary.csv,True,338,PASS
+input_policy.json,True,2221,PASS
+environment.json,True,284,PASS
