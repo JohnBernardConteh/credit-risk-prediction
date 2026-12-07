@@ -59,6 +59,21 @@ def main():
         threshold = get_bundle()["threshold"]
         st.sidebar.info(f"Fixed research threshold: {threshold:.2f}")
 
+        # Research resources and GitHub repository
+        st.sidebar.divider()
+        st.sidebar.subheader("Research Resources")
+
+        st.sidebar.markdown(
+            "[![GitHub Repository]"
+            "(https://img.shields.io/badge/GitHub-Source_Code-181717?logo=github&logoColor=white)]"
+            "(https://github.com/JohnBernardConteh/credit-risk-prediction)"
+        )
+
+        st.sidebar.caption(
+            "Access the research notebook, source code "
+            "and supporting experimental artefacts."
+        )
+
         pages[selected_page]()
 
     except FileNotFoundError as error:
