@@ -296,6 +296,11 @@ def render():
         "(https://github.com/JohnBernardConteh/credit-risk-prediction)"
     )
 
+    st.markdown(
+        "[View research notebook on GitHub]"
+        "(https://github.com/JohnBernardConteh/credit-risk-prediction/blob/main/John_Bernard_Conteh_Project.ipynb)"
+    )
+
     # ========================================================
     # 7. Research limitations
     # ========================================================
@@ -309,3 +314,5 @@ def render():
         "not directly measured. The prototype has not been "
         "established as suitable for operational lending."
     )
+
+
